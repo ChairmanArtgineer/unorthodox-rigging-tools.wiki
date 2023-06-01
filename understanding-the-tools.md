@@ -13,7 +13,24 @@ this tools are viewed in pose mode and work only on the active armature
 
 
 ## mixamo naming tools
+
+this tool is made especifically to rig with the mixamo control rig addon, it helps to handle the naming conventions between blender and mixamo 
+to ease thing like mirror editing and other related aspects.
+
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/bb41e38a-d02d-4a3b-a555-874ade78a78d)
+
+
+
+these tools only work for selected bones
+
+
+### results
 ![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/6ba55560-4356-40b9-8071-421368e39cdf)
+
+
+
+
 
 
 
