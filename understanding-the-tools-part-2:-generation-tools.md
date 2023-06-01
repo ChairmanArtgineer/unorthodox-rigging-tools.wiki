@@ -14,8 +14,7 @@ imports the custom wgt collection that comes with the addon
 
 creates a respective ik and fk chain for 3 selected bones. 
 
-the chain comes with an ik and fk follow system implemented already, the custom property is stored in the last bone for
-the original chian  
+### IMPORTANT: the chain comes with an ik and fk follow system implemented already, the custom property is stored in the last bone for the original chain 
 
 when pressed the following context menu 
 
@@ -41,6 +40,13 @@ context menu inputs:
 bones for demonstration
 
 ![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/29377a8d-6545-4057-ba82-57cb010e8d50)
+
+in this case the Follow property is in Bone.002
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/d974a742-19c5-4787-be40-c9bab40bd9c7)
+
+
+
 
 
  
