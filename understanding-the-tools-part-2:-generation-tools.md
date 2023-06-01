@@ -43,7 +43,8 @@ bones for demonstration
 
 in this case the Follow property is in Bone.002
 
-![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/d974a742-19c5-4787-be40-c9bab40bd9c7)
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/affb4531-7d6d-436a-a654-b357614a8243)
+
 
 
 
