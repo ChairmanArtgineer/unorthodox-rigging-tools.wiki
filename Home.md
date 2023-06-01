@@ -1,4 +1,4 @@
-## # Welcome to the unorthodox rigging toolz wiki wiki
+# Welcome to the unorthodox rigging toolz wiki wiki
 
 
 
