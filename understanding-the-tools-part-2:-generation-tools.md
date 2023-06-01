@@ -1,0 +1,55 @@
+# generation tools
+this  tools are viewed in edit mode and only work in the active armature 
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/46a72d13-e363-4380-99d3-1b9ed183d787)
+
+
+# get custom widgets
+
+imports the custom wgt collection that comes with the addon
+
+# build blocks
+
+## create ik/fk chains
+
+creates a respective ik and fk chain for 3 selected bones. 
+
+the chain comes with an ik and fk follow system implemented already, the custom property is stored in the last bone for
+the original chian  
+
+when pressed the following context menu 
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/7ba97fcd-d36b-40d7-b6f2-64899f5d0ab8)
+
+> prefixex:
+
+> fk prefix is the prefix for the new fk chain
+> ik prefix is the prefix for the new ik chain
+
+> widgets:
+
+> fk chain is for all bones in the fk chain
+> ik target is for the ik effector
+> pole bone is for the ik pole bone
+
+## example
+
+context menu inputs:
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/5f277b59-db88-44a7-ab79-f186390c6555)
+
+bones for demonstration
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/29377a8d-6545-4057-ba82-57cb010e8d50)
+
+
+ 
+
+
+ 
+
+
+
+
+
+> 
