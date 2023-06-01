@@ -30,7 +30,38 @@ these tools only work for selected bones
 
 
 
+## constraint tools 
 
+these tools is overall for quality of life when working with constraints
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/5911e76f-2375-4d32-b982-8b343f0774bc)
+
+### dell bone constraints
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/dfc361e3-6407-4b72-b5f2-3c1915abcbd7)
+
+
+deletes all constraints in the selected bones 
+
+### remove constraint by name & select by constraint 
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/0b1465aa-1e47-434e-b785-7039c3485843)
+
+
+ **remove constraint by name removes all constraints with that name** 
+
+ **select bones by constraint updates the selection to all bones that have a constraint with same name**
+
+
+
+ this operators work based on selected bones and a constraint input bellow
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/07d07e28-e3bd-4744-a48e-c1bce496a2e9)
+
+
+ the constraint name is based on all the current constraints in the active bone 
+
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/abc8c5c7-bfdf-4d6f-ab50-558e5de7e835)
 
 
 
