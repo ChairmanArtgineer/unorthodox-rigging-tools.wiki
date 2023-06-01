@@ -80,6 +80,22 @@ context menu inputs
 
 ![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/f603ba9f-8baa-45bb-9097-e494431c269c)
 
+## add ik 
+
+creates a ik system for only the selected bones (only works with 3 bones)
+
+***
+
+bonus: the pole bone is generated automatically and no widgets are added
+
+
+***
+
+### example:
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/0686080c-99a2-47f6-8b7b-0a2dd796ed2b)
+
+
 
 
 
