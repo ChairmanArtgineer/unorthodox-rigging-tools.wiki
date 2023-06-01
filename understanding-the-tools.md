@@ -1,18 +1,14 @@
-# the widgets
-
-the updated list of widgets by name
-
-[widgets](https://user-images.githubusercontent.com/114254466/242728320-e9b76f82-ed12-4c62-ab63-7a0b812a63a6.png)
 
 
 
-# quality of life tools
+
+# UI
 ![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/f78ef033-a87c-4d1d-8155-f8a630c58239)
 
 this tools are viewed in pose mode and work only on the active armature 
 
 
-## mixamo naming tools
+# mixamo naming tools
 
 this tool is made to handle naming conventions between blender and mixamo
 
@@ -28,13 +24,13 @@ changes the naming conventions for the selected bones
 
 
 
-## constraint tools 
+# constraint tools 
 
 these tools is overall for quality of life when working with constraints
 
 ![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/5911e76f-2375-4d32-b982-8b343f0774bc)
 
-### dell bone constraints
+## dell bone constraints
 
 
 
@@ -43,7 +39,7 @@ these tools is overall for quality of life when working with constraints
 
 > deletes all constraints in the selected bones 
 
-### remove constraint by name & select by constraint 
+## remove constraint by name & select by constraint 
 
 
 
