@@ -63,10 +63,3 @@ these tools is overall for quality of life when working with constraints
 
 
 
-# generation tools
-
-## create crtl chain  
-
-
-
-> 
