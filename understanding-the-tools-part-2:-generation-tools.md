@@ -54,6 +54,40 @@ in this case the Follow property is in Bone.002
 ![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/affb4531-7d6d-436a-a654-b357614a8243)
 
 
+## create crtl chain 
+
+creates a new chain to control the selected bones using a copy transforms constraint (forward kinematics style)
+
+when pressed the following context menu pops up: 
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/77a5163d-9b5c-4f91-88f0-0aef27cd47bb)
+
+> prefix: prefix for the new chain 
+
+> crtl space : target and owner space for the constraint
+
+> widget for all: widget for all new ctrl bones
+
+> use parent: when checked, the new ctrl bones parents are based on themselves. (like duplication). else, the new parents are the orginial bone parent(usefull when doing fingers)
+
+### example
+
+bones for demonstration
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/8f58c530-9d66-4855-a50a-a5d40599eb38)
+
+context menu inputs
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/f603ba9f-8baa-45bb-9097-e494431c269c)
+
+
+
+
+
+
+
+
+
 
 
 
