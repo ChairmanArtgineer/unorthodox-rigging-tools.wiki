@@ -130,7 +130,28 @@ when pressed the following context menu appears:
 ![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/041f55c4-1737-45f5-8c58-3b1fd0205e71)
 
 
-###displace bone 
+### displace bone 
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/144aafd0-6fb2-43fa-b787-0b05d6aec937)
+
+### ctrl bone
+
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/8c9795c4-c89b-484e-81bc-6bdc3ed52fa3)
+
+### normal wave 
+
+amp =  1 freq =  1 
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/92c4c1ff-ad3c-4070-876a-e50eda37de6c)
+
+### spiral wave
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/13554f7b-5154-49b2-b547-877fd37589f7)
+
+
+
+
 
 
 
