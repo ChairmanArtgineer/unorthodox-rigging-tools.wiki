@@ -98,6 +98,46 @@ bonus: the pole bone is generated automatically and no widgets are added
 
 
 
+# custom rigs 
+
+the custom rigs part are for specific cases that may benefit for a automation script 
+
+## sinewave tail 
+
+this automated rig creates a sinewave and spiral movement for the selected chain for only the selected chain of bones
+
+
+when pressed the following context menu appears: 
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/8cbc74ee-97ca-42cd-9a66-22809474d64b)
+
+> displace bone a bone that will rotate the chain with a cubic profile 
+
+> freq bone controls amplitude(x position), circular amplitude(z position) and frequency(y position) of the wave
+
+> spiral bone drives the movement of the wave (y rotation)
+
+> main axis defines if the main axis of movment is the X axis or the Z axis 
+
+***
+
+**important: if needed, all  the parameters are found in the first bone of the chain. also a ctrl bone is spawned in said bone and it works as a parent for the whole chian**
+
+***
+
+### example
+
+![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/041f55c4-1737-45f5-8c58-3b1fd0205e71)
+
+
+###displace bone 
+
+
+
+
+
+
+
 
 
 
