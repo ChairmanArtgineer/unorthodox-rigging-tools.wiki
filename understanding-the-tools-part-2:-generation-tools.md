@@ -147,6 +147,8 @@ amp =  1 freq =  1
 
 ### spiral wave
 
+amp = 1.5 freq = 1 circular amp = 1 
+
 ![image](https://github.com/ChairmanArtgineer/unorthodox-rigging-tools/assets/114254466/13554f7b-5154-49b2-b547-877fd37589f7)
 
 
